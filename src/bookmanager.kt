@@ -50,7 +50,7 @@ fun main()
     l.addbook(book1)
     l.addbook(book2)
     l.bookborrow("python")
-    l.returnBook("C++")
+    l.returnBook("C")
     l.listavariblebook()
 
 }
